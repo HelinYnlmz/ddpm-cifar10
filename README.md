@@ -37,8 +37,6 @@ Open `DDPM_CIFAR10_Colab.ipynb` in Google Colab, select a T4 GPU under *Runtime 
 
 ## Files
 
-- `DDPM_CIFAR10_Colab.ipynb`: main notebook (model, training, sampling)
-- `ddpm_colab.py`: script version of the notebook
-- `DDPM_Rapor.html`, `DDPM Raporu.md`, `ddpm-rapor.pdf`: project report
-- `generate_report.py`, `build_notebook.py`, `convert_to_pdf.py`: helper scripts used to build the report and notebook
+- `DDPM_CIFAR10_Colab.ipynb`: notebook (model, training, sampling)
+- `ddpm-rapor.pdf`: project report
 - `sonuclar/`: training outputs (figures and `loss.csv`)
